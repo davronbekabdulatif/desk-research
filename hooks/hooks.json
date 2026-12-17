@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__exa__.*|mcp__claude-in-chrome__(navigate|computer|find)|WebSearch|WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/skills/desk-research/scripts/check_forbidden.py\" --hook auto",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

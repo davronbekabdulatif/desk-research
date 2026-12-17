@@ -1,0 +1,12 @@
+{
+  "name": "desk-research",
+  "owner": { "name": "Davronbek Abdulatif" },
+  "description": "Скилл desk-research для Claude Code: кабинетное исследование для стратегии на русском.",
+  "plugins": [
+    {
+      "name": "desk-research",
+      "source": "./",
+      "description": "Кабинетное исследование для стратегии: заказ, сбор, анализ, аудит, сверка, ответ стратегу."
+    }
+  ]
+}
